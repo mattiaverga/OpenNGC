@@ -96,4 +96,5 @@
     9: HEASARC lbn table
     10: HEASARC messier table
     11: HEASARC lyngaclust table
+    12: HEASARC globclust table
     99: OpenNGC revised data
